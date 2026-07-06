@@ -1,0 +1,16 @@
+[project]
+name = "saved-wiki-agent"
+version = "0.1.0"
+description = "Telegram LLM-wiki agent for saved screenshots (movies/courses/cashback), built on ADK + Claude"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.116.0",
+    "google-adk>=2.3.0",
+    "google-genai>=2.10.0",
+    "litellm>=1.90.3",
+    "mcp>=1.28.1",
+    "openai>=1.0.0",
+    "python-dotenv>=1.2.2",
+    "python-telegram-bot[job-queue]>=22.8",
+]

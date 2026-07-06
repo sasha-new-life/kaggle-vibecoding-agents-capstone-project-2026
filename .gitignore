@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# Raw personal screenshots (not for public repo)
+raw/
+
+# Automatic pre-overwrite backups of wiki pages (personal data, see wiki_server.py)
+wiki_history/
+
+# Personal wiki data (your actual movies/cashback/bloggers/games) - only the
+# schema/rules ship in the repo; every page is created fresh on first use.
+wiki/*
+!wiki/SCHEMA.md
+
+# Local tooling config
+.claude/
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/
+
